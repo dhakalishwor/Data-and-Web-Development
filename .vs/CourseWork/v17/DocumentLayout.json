@@ -1,0 +1,492 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Data and Web Development\\CourseWork\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|E:\\Data and Web Development\\CourseWork\\coursework\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|solutionrelative:coursework\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|E:\\Data and Web Development\\CourseWork\\coursework\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|solutionrelative:coursework\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|e:\\data and web development\\coursework\\coursework\\movieoccupancyperformer.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|solutionrelative:coursework\\movieoccupancyperformer.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|E:\\Data and Web Development\\CourseWork\\coursework\\movieoccupancyperformer.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|solutionrelative:coursework\\movieoccupancyperformer.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|E:\\Data and Web Development\\CourseWork\\coursework\\booking.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|solutionrelative:coursework\\booking.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|E:\\Data and Web Development\\CourseWork\\coursework\\booking.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|solutionrelative:coursework\\booking.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|E:\\Data and Web Development\\CourseWork\\coursework\\booking.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|solutionrelative:coursework\\booking.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|E:\\Data and Web Development\\CourseWork\\coursework\\theatercityhallmovie.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|solutionrelative:coursework\\theatercityhallmovie.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|E:\\Data and Web Development\\CourseWork\\coursework\\theatercityhallmovie.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|solutionrelative:coursework\\theatercityhallmovie.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|E:\\Data and Web Development\\CourseWork\\coursework\\userticket.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|solutionrelative:coursework\\userticket.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|E:\\Data and Web Development\\CourseWork\\coursework\\movieoccupancyperformer.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|solutionrelative:coursework\\movieoccupancyperformer.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|E:\\Data and Web Development\\CourseWork\\coursework\\theatercityhallmovie.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|solutionrelative:coursework\\theatercityhallmovie.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|E:\\Data and Web Development\\CourseWork\\coursework\\userticket.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|solutionrelative:coursework\\userticket.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|E:\\Data and Web Development\\CourseWork\\coursework\\userticket.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|solutionrelative:coursework\\userticket.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|E:\\Data and Web Development\\CourseWork\\coursework\\default.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|solutionrelative:coursework\\default.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|E:\\Data and Web Development\\CourseWork\\coursework\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|solutionrelative:coursework\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|E:\\Data and Web Development\\CourseWork\\coursework\\showtimes.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|solutionrelative:coursework\\showtimes.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|E:\\Data and Web Development\\CourseWork\\coursework\\showtimes.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|solutionrelative:coursework\\showtimes.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|E:\\Data and Web Development\\CourseWork\\coursework\\showtimes.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|solutionrelative:coursework\\showtimes.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|E:\\Data and Web Development\\CourseWork\\coursework\\tickets.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|solutionrelative:coursework\\tickets.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|E:\\Data and Web Development\\CourseWork\\coursework\\tickets.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|solutionrelative:coursework\\tickets.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|E:\\Data and Web Development\\CourseWork\\coursework\\theatercityhall.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|solutionrelative:coursework\\theatercityhall.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|E:\\Data and Web Development\\CourseWork\\coursework\\theatercityhall.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|solutionrelative:coursework\\theatercityhall.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|E:\\Data and Web Development\\CourseWork\\coursework\\theatercityhall.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|solutionrelative:coursework\\theatercityhall.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|E:\\Data and Web Development\\CourseWork\\coursework\\movies.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|solutionrelative:coursework\\movies.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|E:\\Data and Web Development\\CourseWork\\coursework\\movies.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|solutionrelative:coursework\\movies.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|E:\\Data and Web Development\\CourseWork\\coursework\\users.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|solutionrelative:coursework\\users.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|E:\\Data and Web Development\\CourseWork\\coursework\\users.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|solutionrelative:coursework\\users.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|E:\\Data and Web Development\\CourseWork\\coursework\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{FE14EBF4-8C6C-45F2-BB7C-5C571AD8A948}|CourseWork\\CourseWork.csproj|solutionrelative:coursework\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MovieOccupancyPerformer.aspx.cs",
+              "DocumentMoniker": "E:\\Data and Web Development\\CourseWork\\CourseWork\\MovieOccupancyPerformer.aspx.cs",
+              "RelativeDocumentMoniker": "CourseWork\\MovieOccupancyPerformer.aspx.cs",
+              "ToolTip": "E:\\Data and Web Development\\CourseWork\\CourseWork\\MovieOccupancyPerformer.aspx.cs",
+              "RelativeToolTip": "CourseWork\\MovieOccupancyPerformer.aspx.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAAAGUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T16:15:00.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Booking.aspx.cs",
+              "DocumentMoniker": "E:\\Data and Web Development\\CourseWork\\CourseWork\\Booking.aspx.cs",
+              "RelativeDocumentMoniker": "CourseWork\\Booking.aspx.cs",
+              "ToolTip": "E:\\Data and Web Development\\CourseWork\\CourseWork\\Booking.aspx.cs",
+              "RelativeToolTip": "CourseWork\\Booking.aspx.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAcwEcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T05:42:26.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Booking.aspx.designer.cs",
+              "DocumentMoniker": "E:\\Data and Web Development\\CourseWork\\CourseWork\\Booking.aspx.designer.cs",
+              "RelativeDocumentMoniker": "CourseWork\\Booking.aspx.designer.cs",
+              "ToolTip": "E:\\Data and Web Development\\CourseWork\\CourseWork\\Booking.aspx.designer.cs",
+              "RelativeToolTip": "CourseWork\\Booking.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAcwH0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T05:42:43.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MovieOccupancyPerformer.aspx",
+              "DocumentMoniker": "E:\\Data and Web Development\\CourseWork\\CourseWork\\MovieOccupancyPerformer.aspx",
+              "RelativeDocumentMoniker": "CourseWork\\MovieOccupancyPerformer.aspx",
+              "ToolTip": "E:\\Data and Web Development\\CourseWork\\CourseWork\\MovieOccupancyPerformer.aspx",
+              "RelativeToolTip": "CourseWork\\MovieOccupancyPerformer.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-07T15:50:50.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "E:\\Data and Web Development\\CourseWork\\CourseWork\\Default.aspx",
+              "RelativeDocumentMoniker": "CourseWork\\Default.aspx",
+              "ToolTip": "E:\\Data and Web Development\\CourseWork\\CourseWork\\Default.aspx",
+              "RelativeToolTip": "CourseWork\\Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-07T11:46:59.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Site.Master",
+              "DocumentMoniker": "E:\\Data and Web Development\\CourseWork\\CourseWork\\Site.Master",
+              "RelativeDocumentMoniker": "CourseWork\\Site.Master",
+              "ToolTip": "E:\\Data and Web Development\\CourseWork\\CourseWork\\Site.Master",
+              "RelativeToolTip": "CourseWork\\Site.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-07T12:06:59.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MovieOccupancyPerformer.aspx.designer.cs",
+              "DocumentMoniker": "E:\\Data and Web Development\\CourseWork\\CourseWork\\MovieOccupancyPerformer.aspx.designer.cs",
+              "RelativeDocumentMoniker": "CourseWork\\MovieOccupancyPerformer.aspx.designer.cs",
+              "ToolTip": "E:\\Data and Web Development\\CourseWork\\CourseWork\\MovieOccupancyPerformer.aspx.designer.cs",
+              "RelativeToolTip": "CourseWork\\MovieOccupancyPerformer.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAcwGsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T16:15:37.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TheaterCityHallMovie.aspx.cs",
+              "DocumentMoniker": "E:\\Data and Web Development\\CourseWork\\CourseWork\\TheaterCityHallMovie.aspx.cs",
+              "RelativeDocumentMoniker": "CourseWork\\TheaterCityHallMovie.aspx.cs",
+              "ToolTip": "E:\\Data and Web Development\\CourseWork\\CourseWork\\TheaterCityHallMovie.aspx.cs",
+              "RelativeToolTip": "CourseWork\\TheaterCityHallMovie.aspx.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAUwE0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T16:10:46.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Booking.aspx",
+              "DocumentMoniker": "E:\\Data and Web Development\\CourseWork\\CourseWork\\Booking.aspx",
+              "RelativeDocumentMoniker": "CourseWork\\Booking.aspx",
+              "ToolTip": "E:\\Data and Web Development\\CourseWork\\CourseWork\\Booking.aspx",
+              "RelativeToolTip": "CourseWork\\Booking.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-17T05:41:37.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserTicket.aspx.cs",
+              "DocumentMoniker": "E:\\Data and Web Development\\CourseWork\\CourseWork\\UserTicket.aspx.cs",
+              "RelativeDocumentMoniker": "CourseWork\\UserTicket.aspx.cs",
+              "ToolTip": "E:\\Data and Web Development\\CourseWork\\CourseWork\\UserTicket.aspx.cs",
+              "RelativeToolTip": "CourseWork\\UserTicket.aspx.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAkwHIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T15:54:04.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TheaterCityHallMovie.aspx.designer.cs",
+              "DocumentMoniker": "E:\\Data and Web Development\\CourseWork\\CourseWork\\TheaterCityHallMovie.aspx.designer.cs",
+              "RelativeDocumentMoniker": "CourseWork\\TheaterCityHallMovie.aspx.designer.cs",
+              "ToolTip": "E:\\Data and Web Development\\CourseWork\\CourseWork\\TheaterCityHallMovie.aspx.designer.cs",
+              "RelativeToolTip": "CourseWork\\TheaterCityHallMovie.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAcwGIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T16:10:58.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TheaterCityHallMovie.aspx",
+              "DocumentMoniker": "E:\\Data and Web Development\\CourseWork\\CourseWork\\TheaterCityHallMovie.aspx",
+              "RelativeDocumentMoniker": "CourseWork\\TheaterCityHallMovie.aspx",
+              "ToolTip": "E:\\Data and Web Development\\CourseWork\\CourseWork\\TheaterCityHallMovie.aspx",
+              "RelativeToolTip": "CourseWork\\TheaterCityHallMovie.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-07T15:50:25.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserTicket.aspx",
+              "DocumentMoniker": "E:\\Data and Web Development\\CourseWork\\CourseWork\\UserTicket.aspx",
+              "RelativeDocumentMoniker": "CourseWork\\UserTicket.aspx",
+              "ToolTip": "E:\\Data and Web Development\\CourseWork\\CourseWork\\UserTicket.aspx",
+              "RelativeToolTip": "CourseWork\\UserTicket.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-07T15:49:39.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserTicket.aspx.designer.cs",
+              "DocumentMoniker": "E:\\Data and Web Development\\CourseWork\\CourseWork\\UserTicket.aspx.designer.cs",
+              "RelativeDocumentMoniker": "CourseWork\\UserTicket.aspx.designer.cs",
+              "ToolTip": "E:\\Data and Web Development\\CourseWork\\CourseWork\\UserTicket.aspx.designer.cs",
+              "RelativeToolTip": "CourseWork\\UserTicket.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAYwHQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T15:54:17.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Showtimes.aspx",
+              "DocumentMoniker": "E:\\Data and Web Development\\CourseWork\\CourseWork\\Showtimes.aspx",
+              "RelativeDocumentMoniker": "CourseWork\\Showtimes.aspx",
+              "ToolTip": "E:\\Data and Web Development\\CourseWork\\CourseWork\\Showtimes.aspx",
+              "RelativeToolTip": "CourseWork\\Showtimes.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-07T15:23:19.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "TheaterCityHall.aspx",
+              "DocumentMoniker": "E:\\Data and Web Development\\CourseWork\\CourseWork\\TheaterCityHall.aspx",
+              "RelativeDocumentMoniker": "CourseWork\\TheaterCityHall.aspx",
+              "ToolTip": "E:\\Data and Web Development\\CourseWork\\CourseWork\\TheaterCityHall.aspx",
+              "RelativeToolTip": "CourseWork\\TheaterCityHall.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-07T15:09:19.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Default.aspx.cs",
+              "DocumentMoniker": "E:\\Data and Web Development\\CourseWork\\CourseWork\\Default.aspx.cs",
+              "RelativeDocumentMoniker": "CourseWork\\Default.aspx.cs",
+              "ToolTip": "E:\\Data and Web Development\\CourseWork\\CourseWork\\Default.aspx.cs",
+              "RelativeToolTip": "CourseWork\\Default.aspx.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAYwFYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T11:49:53.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Tickets.aspx",
+              "DocumentMoniker": "E:\\Data and Web Development\\CourseWork\\CourseWork\\Tickets.aspx",
+              "RelativeDocumentMoniker": "CourseWork\\Tickets.aspx",
+              "ToolTip": "E:\\Data and Web Development\\CourseWork\\CourseWork\\Tickets.aspx",
+              "RelativeToolTip": "CourseWork\\Tickets.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-07T15:19:43.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Movies.aspx.cs",
+              "DocumentMoniker": "E:\\Data and Web Development\\CourseWork\\CourseWork\\Movies.aspx.cs",
+              "RelativeDocumentMoniker": "CourseWork\\Movies.aspx.cs",
+              "ToolTip": "E:\\Data and Web Development\\CourseWork\\CourseWork\\Movies.aspx.cs",
+              "RelativeToolTip": "CourseWork\\Movies.aspx.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAYwEQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T14:01:40.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Default.aspx.designer.cs",
+              "DocumentMoniker": "E:\\Data and Web Development\\CourseWork\\CourseWork\\Default.aspx.designer.cs",
+              "RelativeDocumentMoniker": "CourseWork\\Default.aspx.designer.cs",
+              "ToolTip": "E:\\Data and Web Development\\CourseWork\\CourseWork\\Default.aspx.designer.cs",
+              "RelativeToolTip": "CourseWork\\Default.aspx.designer.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAUwCkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T15:31:44.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "TheaterCityHall.aspx.cs",
+              "DocumentMoniker": "E:\\Data and Web Development\\CourseWork\\CourseWork\\TheaterCityHall.aspx.cs",
+              "RelativeDocumentMoniker": "CourseWork\\TheaterCityHall.aspx.cs",
+              "ToolTip": "E:\\Data and Web Development\\CourseWork\\CourseWork\\TheaterCityHall.aspx.cs",
+              "RelativeToolTip": "CourseWork\\TheaterCityHall.aspx.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAmwGwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T14:48:25.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Tickets.aspx.cs",
+              "DocumentMoniker": "E:\\Data and Web Development\\CourseWork\\CourseWork\\Tickets.aspx.cs",
+              "RelativeDocumentMoniker": "CourseWork\\Tickets.aspx.cs",
+              "ToolTip": "E:\\Data and Web Development\\CourseWork\\CourseWork\\Tickets.aspx.cs",
+              "RelativeToolTip": "CourseWork\\Tickets.aspx.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAIwD8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T15:22:27.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Showtimes.aspx.cs",
+              "DocumentMoniker": "E:\\Data and Web Development\\CourseWork\\CourseWork\\Showtimes.aspx.cs",
+              "RelativeDocumentMoniker": "CourseWork\\Showtimes.aspx.cs",
+              "ToolTip": "E:\\Data and Web Development\\CourseWork\\CourseWork\\Showtimes.aspx.cs",
+              "RelativeToolTip": "CourseWork\\Showtimes.aspx.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAIwEEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T15:25:36.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Showtimes.aspx.designer.cs",
+              "DocumentMoniker": "E:\\Data and Web Development\\CourseWork\\CourseWork\\Showtimes.aspx.designer.cs",
+              "RelativeDocumentMoniker": "CourseWork\\Showtimes.aspx.designer.cs",
+              "ToolTip": "E:\\Data and Web Development\\CourseWork\\CourseWork\\Showtimes.aspx.designer.cs",
+              "RelativeToolTip": "CourseWork\\Showtimes.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAcwHQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T15:25:51.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Movies.aspx",
+              "DocumentMoniker": "E:\\Data and Web Development\\CourseWork\\CourseWork\\Movies.aspx",
+              "RelativeDocumentMoniker": "CourseWork\\Movies.aspx",
+              "ToolTip": "E:\\Data and Web Development\\CourseWork\\CourseWork\\Movies.aspx",
+              "RelativeToolTip": "CourseWork\\Movies.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-07T13:58:44.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "TheaterCityHall.aspx.designer.cs",
+              "DocumentMoniker": "E:\\Data and Web Development\\CourseWork\\CourseWork\\TheaterCityHall.aspx.designer.cs",
+              "RelativeDocumentMoniker": "CourseWork\\TheaterCityHall.aspx.designer.cs",
+              "ToolTip": "E:\\Data and Web Development\\CourseWork\\CourseWork\\TheaterCityHall.aspx.designer.cs",
+              "RelativeToolTip": "CourseWork\\TheaterCityHall.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAcwLMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T14:49:50.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Users.aspx.cs",
+              "DocumentMoniker": "E:\\Data and Web Development\\CourseWork\\CourseWork\\Users.aspx.cs",
+              "RelativeDocumentMoniker": "CourseWork\\Users.aspx.cs",
+              "ToolTip": "E:\\Data and Web Development\\CourseWork\\CourseWork\\Users.aspx.cs",
+              "RelativeToolTip": "CourseWork\\Users.aspx.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAYwEMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T12:26:13.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Web.config",
+              "DocumentMoniker": "E:\\Data and Web Development\\CourseWork\\CourseWork\\Web.config",
+              "RelativeDocumentMoniker": "CourseWork\\Web.config",
+              "ToolTip": "E:\\Data and Web Development\\CourseWork\\CourseWork\\Web.config",
+              "RelativeToolTip": "CourseWork\\Web.config",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAYwIcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-03-07T11:56:08.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Users.aspx",
+              "DocumentMoniker": "E:\\Data and Web Development\\CourseWork\\CourseWork\\Users.aspx",
+              "RelativeDocumentMoniker": "CourseWork\\Users.aspx",
+              "ToolTip": "E:\\Data and Web Development\\CourseWork\\CourseWork\\Users.aspx",
+              "RelativeToolTip": "CourseWork\\Users.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-07T12:18:38.219Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
